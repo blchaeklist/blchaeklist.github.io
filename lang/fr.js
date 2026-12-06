@@ -1,4 +1,4 @@
-// BLchaek List - pack de langue français (chargé uniquement quand cette langue est utilisée).
+// BLchaeklist - pack de langue français (chargé uniquement quand cette langue est utilisée).
 window.BLT_LANGS = window.BLT_LANGS || {};
 window.BLT_LANGS.fr = {
   label: "FR",
@@ -18,7 +18,7 @@ window.BLT_LANGS.fr = {
     subtitle: "PAR @APHRODIS.BLM",
     openMenuAria: "Ouvrir le menu",
     closeMenuAria: "Fermer le menu",
-    helpAria: "Comment utiliser BLchaek List",
+    helpAria: "Comment utiliser BLchaeklist",
     backAria: "Retour",
     closeAria: "Fermer",
     langAria: "Langue",
@@ -58,7 +58,7 @@ window.BLT_LANGS.fr = {
     emptyNoResults: "Aucun titre trouvé. Essayez une autre recherche ou un autre filtre.",
     resetBtn: "Réinitialiser les filtres",
     coverFallback: "COUVERTURE",
-    footerText: "BLchaek List. Développé par @aphrodis.blm - Version 1.0 (décembre 2026)",
+    footerText: "BLchaeklist. Développé par @aphrodis.blm - Version 1.0 (décembre 2026)",
     backToTopAria: "Retour en haut",
 
     editAria: "Modifier {title}",
@@ -106,7 +106,7 @@ window.BLT_LANGS.fr = {
     saveError: "Enregistrement impossible. Le stockage du navigateur est peut-être plein ou bloqué.",
     storageUnavailable: "Le stockage est indisponible dans ce navigateur : votre liste ne sera pas conservée à la fermeture de la page.",
 
-    helpTitle: "Comment utiliser BLchaek List",
+    helpTitle: "Comment utiliser BLchaeklist",
     helpIntro: "Un tour rapide de votre liste de lecture personnelle.",
     helpStep1Label: "Étape 1",
     helpStep1Title: "Ajouter un titre",
@@ -145,7 +145,7 @@ window.BLT_LANGS.fr = {
     stBrowserHint: "L'espace que votre navigateur autorise ce site à utiliser sur cet appareil.",
     stBrowserOf: "{used} utilisés sur {quota}",
     stOverview: "Vue d'ensemble",
-    stUsedByApp: "utilisés par BLchaek List sur cet appareil",
+    stUsedByApp: "utilisés par BLchaeklist sur cet appareil",
     stRowCovers: "Couvertures",
     stRowTitles: "Titres",
     stRowPrefs: "Préférences",
@@ -168,7 +168,7 @@ window.BLT_LANGS.fr = {
     stImportTitle: "Importer une sauvegarde",
     stImportHint: "Restaurez une sauvegarde ou déplacez votre liste depuis un autre appareil.",
     stImportBtn: "Choisir un fichier .zip",
-    stImportBad: "Ce fichier n'est pas une sauvegarde BLchaek List valide.",
+    stImportBad: "Ce fichier n'est pas une sauvegarde BLchaeklist valide.",
     stImportNewer: "Cette sauvegarde a été créée avec une version plus récente du site.",
     stImportTooBig: "Ce fichier de sauvegarde est trop volumineux.",
     stImportPreview: "Sauvegarde du {date}",
