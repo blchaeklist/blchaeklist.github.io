@@ -1,4 +1,4 @@
-// BLchaek List - English language pack (loaded only when this language is used).
+// BLchaeklist - English language pack (loaded only when this language is used).
 window.BLT_LANGS = window.BLT_LANGS || {};
 window.BLT_LANGS.en = {
   label: "EN",
@@ -18,7 +18,7 @@ window.BLT_LANGS.en = {
     subtitle: "BY @APHRODIS.BLM",
     openMenuAria: "Open menu",
     closeMenuAria: "Close menu",
-    helpAria: "How to use BLchaek List",
+    helpAria: "How to use BLchaeklist",
     backAria: "Back",
     closeAria: "Close",
     langAria: "Language",
@@ -58,7 +58,7 @@ window.BLT_LANGS.en = {
     emptyNoResults: "No titles found. Try another search or filter.",
     resetBtn: "Reset filters",
     coverFallback: "COVER",
-    footerText: "BLchaek List. Developed by @aphrodis.blm - Version 1.0 (December 2026)",
+    footerText: "BLchaeklist. Developed by @aphrodis.blm - Version 1.0 (December 2026)",
     backToTopAria: "Back to top",
 
     editAria: "Edit {title}",
@@ -106,7 +106,7 @@ window.BLT_LANGS.en = {
     saveError: "Could not save. Your browser storage may be full or blocked.",
     storageUnavailable: "Storage is unavailable in this browser: your list will not be saved after you close the page.",
 
-    helpTitle: "How to use BLchaek List",
+    helpTitle: "How to use BLchaeklist",
     helpIntro: "A quick tour of your personal reading list.",
     helpStep1Label: "Step 1",
     helpStep1Title: "Add a title",
@@ -145,7 +145,7 @@ window.BLT_LANGS.en = {
     stBrowserHint: "The space your browser allows this site to use on this device.",
     stBrowserOf: "{used} of {quota} used",
     stOverview: "Overview",
-    stUsedByApp: "used by BLchaek List on this device",
+    stUsedByApp: "used by BLchaeklist on this device",
     stRowCovers: "Cover photos",
     stRowTitles: "Titles",
     stRowPrefs: "Preferences",
@@ -168,7 +168,7 @@ window.BLT_LANGS.en = {
     stImportTitle: "Import a backup",
     stImportHint: "Restore a backup, or move your list from another device.",
     stImportBtn: "Choose a .zip file",
-    stImportBad: "This file is not a valid BLchaek List backup.",
+    stImportBad: "This file is not a valid BLchaeklist backup.",
     stImportNewer: "This backup was made with a newer version of the site.",
     stImportTooBig: "This backup file is too large.",
     stImportPreview: "Backup from {date}",
