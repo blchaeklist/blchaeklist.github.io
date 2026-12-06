@@ -30,7 +30,7 @@ window.BLT_LANGS.fr = {
     sectionYourData: "Mes données",
     statsTitle: "Statistiques",
     statsDesc: "Voyez d'un coup d'œil tout ce que vous avez lu.",
-    creatorAccount: "@aphrodis.blm (Créatrice)",
+    creatorAccount: "@aphrodis.blm (Créateur)",
 
     descriptionHTML: "Votre liste de lecture BL personnelle. Touchez <strong>+1</strong> sur une couverture pour noter le prochain chapitre ou épisode.",
     searchPlaceholder: "Rechercher dans votre liste...",
